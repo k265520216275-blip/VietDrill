@@ -1,0 +1,6 @@
+{
+  "name": "Việt phục Remix - Bản đồ tương tác & Di sản Cổ phục",
+  "description": "Bản đồ tương tác 34 tỉnh thành và 2 quần đảo Hoàng Sa - Trường Sa, thư viện cổ phục, studio phối trang phục thông minh cảnh báo sai lệch văn hóa, trải nghiệm AR và diễn đàn di sản.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
